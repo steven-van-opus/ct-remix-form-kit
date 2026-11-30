@@ -12,10 +12,11 @@
   }
 }
 </script>
-<main id="app"><p>Loading Remix components…</p></main>
+<main id="app"><p id="runtime-status">Loading Remix components…</p></main>
 <script type="module">
 try {
   await import("./app.mjs");
+  document.querySelector("#runtime-status")?.remove();
 } catch {
   document.querySelector("#app").textContent = "The Remix runtime could not load. Check your connection and refresh.";
 }

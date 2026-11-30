@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remix Form Kit</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{
+  "imports": {
+    "remix/component": "https://esm.sh/@remix-run/component@1.3.0",
+    "remix/component/jsx-runtime": "https://esm.sh/@remix-run/component@1.3.0/jsx-runtime"
+  }
+}
+</script>
+<main id="app"><p>Loading Remix components…</p></main>
+<script type="module">
+try {
+  await import("./app.mjs");
+} catch {
+  document.querySelector("#app").textContent = "The Remix runtime could not load. Check your connection and refresh.";
+}
+</script>

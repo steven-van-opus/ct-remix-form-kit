@@ -1,0 +1,23 @@
+:root{font-family:Arial,sans-serif;color:#17274f;background:#e9efff}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:1210px;margin:auto;padding:63px 36px}
+.eyebrow{font-size:13px;letter-spacing:.13em;color:#325196;font-weight:700}
+h1{font-size:clamp(44px,8.6vw,104px);letter-spacing:-.083em;margin:0}
+header p:last-child{font-size:20px;color:#294782}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;margin-top:38px;align-items:start}
+form,.preview{padding:28px;border-radius:14px;border:1px solid #abbde5}
+form{background:#fff}
+.preview{background:#dce8ff}
+h2{margin:0 0 23px;font-size:25px}
+label{display:grid;gap:7px;margin-bottom:16px;font-size:14px;font-weight:700}
+input,select,textarea,button{font:inherit;border:1px solid #8ba3d7;border-radius:7px;padding:11px;color:inherit}
+input,select,textarea{width:100%;background:white}
+button{font-weight:700;cursor:pointer;background:#1e459e;color:white}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #2f57bb;outline-offset:2px}
+.error{margin:0;color:#9d2128}
+.error:not(:empty){margin-top:10px}
+dl{margin:0}
+dt{color:#355392;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin-top:20px}
+dd{font-size:18px;margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:700px){main{padding:30px 18px}.workspace{grid-template-columns:1fr;gap:16px}form,.preview{padding:19px}}
